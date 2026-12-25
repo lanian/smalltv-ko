@@ -42,7 +42,7 @@ curl -X POST http://smalltv-desk.local/api/notify \
 - `type`: `info`, `warning`, `alert`. 색과 그림이 달라져요.
 - `ttl`: 띄워 두는 시간. 2~120초예요.
 - `headline`: `true`면 제목이 크게 나와요.
-- 설정 페이지에 비밀번호를 정했다면 `--digest -u 이름:비밀번호`를 붙이세요.
+- 설정 페이지에 비밀번호를 정했다면 `--digest -u admin:비밀번호`를 붙이세요.
 
 ## 알아 둘 점
 

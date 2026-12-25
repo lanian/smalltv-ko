@@ -24,10 +24,10 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.2.1**
-- 파일: [smalltv-ko-1.2.1-c2-sdc2.bin](firmware/smalltv-ko-1.2.1-c2-sdc2.bin) (1,560,032바이트)
-- SHA-256: `1c3e658eabd108935033a975b477484a4630ae0984cff872bc081792a7f68f47`
-- 소스: [smalltv-ko-1.2.1-source.tar.gz](source/smalltv-ko-1.2.1-source.tar.gz)
+- 버전: **1.3.1**
+- 파일: [smalltv-ko-1.3.1-c2-sdc2.bin](firmware/smalltv-ko-1.3.1-c2-sdc2.bin) (1,567,216바이트)
+- SHA-256: `4e48a3bd8e1d289de027d1312fdc30292efd181f2cbaa137406aac59fb45f851`
+- 소스: [smalltv-ko-1.3.1-source.tar.gz](source/smalltv-ko-1.3.1-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
