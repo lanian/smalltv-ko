@@ -4,6 +4,23 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 원본을 만든 분이나 제조사와는 관계없는 비공식 버전이에요.
 
+그림을 누르면 그 기능의 자세한 설명이 열려요.
+
+<p>
+<a href="guide/weather.md"><img src="images/menu-weather.png" width="150" alt="날씨: 지금 기온과 비 소식, 나흘 예보가 나온 기기 화면"></a>
+<a href="guide/bus.md"><img src="images/menu-bus.png" width="150" alt="버스 도착: 버스 세 대의 노선과 남은 시간이 나온 기기 화면"></a>
+<a href="guide/photo.md"><img src="images/menu-photo.png" width="150" alt="사진 액자: 노을 그림 위에 날짜와 시각이 나온 기기 화면"></a>
+<a href="guide/clock.md"><img src="images/menu-clock.png" width="150" alt="테마 시계: 요일, 시각, 양력과 음력 날짜가 나온 기기 화면"></a>
+<a href="guide/screen.md"><img src="images/menu-screen.png" width="150" alt="화면과 순환: 밝은 배경으로 나온 버스 도착 화면"></a>
+<a href="guide/homeassistant.md"><img src="images/menu-homeassistant.png" width="150" alt="Home Assistant: 창문을 열라는 말과 안팎의 기온이 나온 기기 화면"></a>
+<a href="guide/connect.md"><img src="images/menu-connect.png" width="150" alt="WiFi와 핫스팟: 휴대폰 핫스팟을 기다리는 기기 화면"></a>
+<a href="guide/update.md"><img src="images/menu-update.png" width="150" alt="자동 업데이트: 새 버전을 47% 받은 기기 화면"></a>
+<a href="guide/devices.md"><img src="images/menu-devices.png" width="150" alt="내 기기: 집에 있는 SmallTV 네 대의 목록"></a>
+<a href="guide/settings.md"><img src="images/menu-settings.png" width="150" alt="설정 페이지: 상태 탭의 첫 부분"></a>
+</p>
+
+<sub>그림은 기기와 같은 그리기 코드로 컴퓨터에서 그린 것이고, 기기를 찍은 사진은 아니에요. 날씨, 버스, 이름, 주소는 지어낸 값이에요.</sub>
+
 ## 지금 버전
 
 <!-- latest -->
@@ -17,14 +34,18 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 ## 들어 있는 것
 
-- 한글 화면과 한국어 설정 페이지, 테마 시계와 한국어 날짜, 음력
-- 날씨, 비와 눈 예고(언제, 얼마나), 어제와 기온 비교, 해 뜨고 지는 시각, 기상청 특보, 미세먼지
-- 버스 도착 정보: 광주, 화순, 그 밖에 국토교통부(TAGO)에 있는 도시
-- 사진 액자
-- 내 기기: 집에 있는 다른 SmallTV의 이름과 버전을 설정 페이지에서 보기
-- Home Assistant(MQTT), WireGuard, 휴대폰 핫스팟으로 쓰기
+- **[날씨](guide/weather.md)**: 지금 날씨, 시간별 날씨, 미세먼지, 비와 눈 예고(언제, 얼마나), 기상청 특보
+- **[버스 도착](guide/bus.md)**: 광주, 화순, 그 밖에 국토교통부(TAGO)에 있는 도시. 나갈 시간도 알려 줘요
+- **[사진 액자](guide/photo.md)**: 휴대폰의 사진을 넣고, 그 위에 시계를 보여 줘요
+- **[테마 시계](guide/clock.md)**: 한국어 날짜와 음력. 테마를 여러 개 넣고 저절로 바꿀 수 있어요
+- **[화면과 순환](guide/screen.md)**: 여러 화면을 번갈아 보기, 밝은 배경과 어두운 배경, 야간 모드
+- **[Home Assistant](guide/homeassistant.md)**: 직접 만든 화면(MQTT)과 알림 보내기
+- **[WiFi와 핫스팟](guide/connect.md)**: 휴대폰 핫스팟으로만 쓰기, WireGuard
+- **[자동 업데이트](guide/update.md)**: 새 버전을 스스로 받아 설치하고, 문제가 있으면 되돌려요
+- **[내 기기](guide/devices.md)**: 집에 있는 다른 SmallTV의 이름과 버전을 한눈에 보기
+- **[설정 페이지](guide/settings.md)**: 휴대폰으로 여는 한국어 설정 페이지, 비밀번호, 백업
 
-기상청, 에어코리아와 버스(화순 제외)는 [공공데이터포털](https://www.data.go.kr)에서 받은 본인의 인증키가 있어야 나와요.
+기상특보, 미세먼지, 버스(화순 제외)는 공공데이터포털에서 받은 본인의 인증키가 있어야 나와요. 무료이고, [인증키 받기](guide/key.md)에 순서가 있어요.
 
 ## 설치하기
 
@@ -45,6 +66,8 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 5. 기기가 재시작하고 화면에 **설정 모드**가 나와요. 휴대폰으로 `SmallTV-Setup` WiFi에 연결하고 `http://192.168.4.1`을 여세요.
 6. **WiFi** 탭에서 **네트워크 찾기**로 집 WiFi를 고르고 비밀번호를 넣은 뒤 **저장하고 연결 (재시작)** 버튼을 누르세요.
 
+<p><img src="images/install.png" width="480" alt="5번의 설정 모드 화면: SmallTV-Setup WiFi에 연결하고 192.168.4.1 열기. 6번에서 연결됐을 때의 화면: 네트워크 이름과 설정 페이지의 주소"></p>
+
 3번에서 1분쯤 뒤에 **Failed**가 나오면, 제조사 화면을 움직이는 그림(GIF)이 없는 것으로 바꾸고 다시 올려 보세요.
 
 이 순서는 [원본의 설치 안내](https://giovi321.github.io/smalltv-mod/getting-started/flashing/#the-sdc2-board)와 [CAW Clock의 설치 안내](https://github.com/caw7777/caw-clock/blob/main/INSTALL.md#d-from-the-factory-firmware-sdc2)를 따른 것이에요. 시리얼로 백업하고 설치하는 방법도 원본의 안내에 있어요.
@@ -56,19 +79,15 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 ### 설치한 다음
 
-처음 쓰는 기기는 **날씨** 탭의 특보를 볼 지역과 미세먼지 측정소가 광주 동구로 되어 있어요. 사는 곳으로 바꾸세요.
+1. **시계** 탭에서 시간대를 `Asia/Seoul`, 시계 언어를 **한국어**로 고르세요.
+2. **날씨** 탭의 **기기 위치**에서 사는 곳을 찾아 고르세요. 특보를 볼 지역과 미세먼지 측정소는 광주 동구로 되어 있으니 함께 바꾸세요.
+3. **화면** 탭의 **모드**에서 볼 화면을 고르고 **설정 저장**을 누르세요. 고르기 전에는 Home Assistant 안내 화면이 나와요.
 
 ## 자동 업데이트
 
-기기는 하루 한 번 이 저장소를 보고, 새 버전이 있으면 새벽 4시쯤 받아서 설치해요. 재시작하고 1~3분쯤 걸려요.
+기기는 하루 한 번 이 저장소를 보고, 새 버전이 있으면 새벽 4시쯤 받아서 설치해요. 재시작하고 1~3분쯤 걸려요. 시각을 바꾸거나 끄는 방법, 쓰는 데이터, 안전장치는 [자동 업데이트](guide/update.md)에 있어요.
 
-켜 둔 기능이 메모리를 많이 써서 도중에 확인할 수 없는 기기는, 새벽 4시쯤 하루 한 번 재시작해서 확인해요. 새 버전이 없으면 1분 안팎에 원래 화면으로 돌아와요.
-
-- **바꾸거나 끄기**: 설정 페이지의 **시스템** 탭 **GitHub에서 업데이트**에서 시각을 바꾸거나, 알림만 받거나, 끌 수 있어요.
-- **데이터**: 확인에 하루 10~20KB, 설치할 때 2MB쯤 써요.
-- **받다가 멈추면**: 1.1.1까지의 버전은 새 버전을 받다가 메모리가 모자라 멈출 수 있어요. 자꾸 멈추면 위의 "지금 버전"에서 파일을 받아 **수동 업데이트 (OTA)** 카드에 한 번 올려 주세요. 1.2.1부터는 나눠 받고 이어받아요.
-- **안전장치**: 받은 파일이 여기에 적힌 SHA-256과 다르면 설치하지 않아요. 새 버전이 계속 멈추면 전 버전으로 되돌아가요.
-- **이 저장소로 보내는 것**: 없어요. 파일을 받을 때 GitHub에 기기의 인터넷 주소와 펌웨어 이름(`smalltv-mod`)이 보일 뿐이에요.
+**1.1.1까지의 버전**은 새 버전을 받다가 메모리가 모자라 멈출 수 있어요. 자꾸 멈추면 위의 "지금 버전"에서 파일을 받아 **수동 업데이트 (OTA)** 카드에 한 번 올려 주세요. 1.2.1부터는 나눠 받고 이어받아요.
 
 ## 되돌리기
 
