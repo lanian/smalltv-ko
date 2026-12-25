@@ -7,10 +7,10 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.1.1**
-- 파일: [smalltv-ko-1.1.1-c2-sdc2.bin](firmware/smalltv-ko-1.1.1-c2-sdc2.bin) (1,566,256바이트)
-- SHA-256: `16c84173047512be48c1d2ef25a2929cf3adb6e0eb593b949de25fdec37721c7`
-- 소스: [smalltv-ko-1.1.1-source.tar.gz](source/smalltv-ko-1.1.1-source.tar.gz)
+- 버전: **1.2.1**
+- 파일: [smalltv-ko-1.2.1-c2-sdc2.bin](firmware/smalltv-ko-1.2.1-c2-sdc2.bin) (1,560,032바이트)
+- SHA-256: `1c3e658eabd108935033a975b477484a4630ae0984cff872bc081792a7f68f47`
+- 소스: [smalltv-ko-1.2.1-source.tar.gz](source/smalltv-ko-1.2.1-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
@@ -21,6 +21,7 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 - 날씨, 비와 눈 예고(언제, 얼마나), 어제와 기온 비교, 해 뜨고 지는 시각, 기상청 특보, 미세먼지
 - 버스 도착 정보: 광주, 화순, 그 밖에 국토교통부(TAGO)에 있는 도시
 - 사진 액자
+- 내 기기: 집에 있는 다른 SmallTV의 이름과 버전을 설정 페이지에서 보기
 - Home Assistant(MQTT), WireGuard, 휴대폰 핫스팟으로 쓰기
 
 기상청, 에어코리아와 버스(화순 제외)는 [공공데이터포털](https://www.data.go.kr)에서 받은 본인의 인증키가 있어야 나와요.
@@ -64,7 +65,8 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 켜 둔 기능이 메모리를 많이 써서 도중에 확인할 수 없는 기기는, 새벽 4시쯤 하루 한 번 재시작해서 확인해요. 새 버전이 없으면 1분 안팎에 원래 화면으로 돌아와요.
 
 - **바꾸거나 끄기**: 설정 페이지의 **시스템** 탭 **GitHub에서 업데이트**에서 시각을 바꾸거나, 알림만 받거나, 끌 수 있어요.
-- **데이터**: 확인에 하루 10~20KB, 설치할 때 1.5MB쯤 써요.
+- **데이터**: 확인에 하루 10~20KB, 설치할 때 2MB쯤 써요.
+- **받다가 멈추면**: 1.1.1까지의 버전은 새 버전을 받다가 메모리가 모자라 멈출 수 있어요. 자꾸 멈추면 위의 "지금 버전"에서 파일을 받아 **수동 업데이트 (OTA)** 카드에 한 번 올려 주세요. 1.2.1부터는 나눠 받고 이어받아요.
 - **안전장치**: 받은 파일이 여기에 적힌 SHA-256과 다르면 설치하지 않아요. 새 버전이 계속 멈추면 전 버전으로 되돌아가요.
 - **이 저장소로 보내는 것**: 없어요. 파일을 받을 때 GitHub에 기기의 인터넷 주소와 펌웨어 이름(`smalltv-mod`)이 보일 뿐이에요.
 
