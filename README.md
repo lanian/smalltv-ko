@@ -7,10 +7,10 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.0.0**
-- 파일: [smalltv-ko-1.0.0-c2-sdc2.bin](firmware/smalltv-ko-1.0.0-c2-sdc2.bin) (1,559,712바이트)
-- SHA-256: `af36888d95a5c20865ccc12e0c1d8acaf2706ab0a28718f46d03adb536b20049`
-- 소스: [smalltv-ko-1.0.0-source.tar.gz](source/smalltv-ko-1.0.0-source.tar.gz)
+- 버전: **1.0.2**
+- 파일: [smalltv-ko-1.0.2-c2-sdc2.bin](firmware/smalltv-ko-1.0.2-c2-sdc2.bin) (1,559,664바이트)
+- SHA-256: `b25d79608a8d430619b7a79c417256a9fef47c35ebb2f045da48ae6e4e1c25e3`
+- 소스: [smalltv-ko-1.0.2-source.tar.gz](source/smalltv-ko-1.0.2-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
@@ -60,6 +60,8 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 자동 업데이트
 
 기기는 하루 한 번 이 저장소를 보고, 새 버전이 있으면 새벽 4시쯤 받아서 설치해요. 재시작하고 1~3분쯤 걸려요.
+
+켜 둔 기능이 메모리를 많이 써서 도중에 확인할 수 없는 기기는, 새벽 4시쯤 하루 한 번 재시작해서 확인해요. 새 버전이 없으면 1분 안팎에 원래 화면으로 돌아와요.
 
 - **바꾸거나 끄기**: 설정 페이지의 **시스템** 탭 **GitHub에서 업데이트**에서 시각을 바꾸거나, 알림만 받거나, 끌 수 있어요.
 - **데이터**: 확인에 하루 10~20KB, 설치할 때 1.5MB쯤 써요.
