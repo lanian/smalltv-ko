@@ -7,10 +7,10 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.0.2**
-- 파일: [smalltv-ko-1.0.2-c2-sdc2.bin](firmware/smalltv-ko-1.0.2-c2-sdc2.bin) (1,559,664바이트)
-- SHA-256: `b25d79608a8d430619b7a79c417256a9fef47c35ebb2f045da48ae6e4e1c25e3`
-- 소스: [smalltv-ko-1.0.2-source.tar.gz](source/smalltv-ko-1.0.2-source.tar.gz)
+- 버전: **1.1.1**
+- 파일: [smalltv-ko-1.1.1-c2-sdc2.bin](firmware/smalltv-ko-1.1.1-c2-sdc2.bin) (1,566,256바이트)
+- SHA-256: `16c84173047512be48c1d2ef25a2929cf3adb6e0eb593b949de25fdec37721c7`
+- 소스: [smalltv-ko-1.1.1-source.tar.gz](source/smalltv-ko-1.1.1-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
@@ -18,7 +18,7 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 ## 들어 있는 것
 
 - 한글 화면과 한국어 설정 페이지, 테마 시계와 한국어 날짜, 음력
-- 날씨와 비 예고, 기상청 특보, 미세먼지
+- 날씨, 비와 눈 예고(언제, 얼마나), 어제와 기온 비교, 해 뜨고 지는 시각, 기상청 특보, 미세먼지
 - 버스 도착 정보: 광주, 화순, 그 밖에 국토교통부(TAGO)에 있는 도시
 - 사진 액자
 - Home Assistant(MQTT), WireGuard, 휴대폰 핫스팟으로 쓰기
