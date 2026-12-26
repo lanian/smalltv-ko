@@ -1,6 +1,6 @@
 # SmallTV 한글판
 
-SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giovi321/smalltv-mod)의 한글판 펌웨어예요(원본 3.19.1을 바탕으로 했어요). 화면과 설정 페이지가 한국어이고, 새 버전이 나오면 기기가 여기에서 받아 스스로 설치해요.
+SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [smalltv-mod](https://github.com/giovi321/smalltv-mod)의 한글판 펌웨어예요(원본 3.19.1을 바탕으로 했어요). 화면과 설정 페이지가 한국어이고, 새 버전이 나오면 기기가 여기에서 받아 스스로 설치해요.
 
 원본을 만든 분이나 제조사와는 관계없는 비공식 버전이에요.
 
@@ -21,13 +21,34 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 <sub>그림은 기기와 같은 그리기 코드로 컴퓨터에서 그린 것이고, 기기를 찍은 사진은 아니에요. 날씨, 버스, 이름, 주소는 지어낸 값이에요.</sub>
 
+## 어떤 기기에 쓰나요
+
+작은 상자 모양의 SmallTV 가운데 **SDC2 보드가 든 제품 전용**이에요. 같은 상자에 다른 보드를 넣은 제품도 팔려서, 겉모습만으로는 구별할 수 없어요.
+
+<p>
+<img src="images/device-sdc2.jpg" width="31%" alt="기기: 화면이 달린 검은색 정육면체 상자">
+<img src="images/board-sdc2-front.jpg" width="31%" alt="보드 앞면: 가운데에 작은 네모 칩(ESP8684), 그 오른쪽에 26MHz 부품, 위에 화면 연결 단자, 아래에 USB-C 단자">
+<img src="images/board-sdc2-back.jpg" width="31%" alt="보드 뒷면: IO0부터 IO18까지 적힌 시험용 자리와, 오른쪽에 G, 9, E, 3V3, TX, TX라고 적힌 단자 여섯 개">
+</p>
+
+<sub>왼쪽부터 기기, 보드 앞면, 보드 뒷면. 기기 화면에 나온 것은 영문 원본의 테마이고 한글판이 아니에요. 사진: Gablspul(기기), ozunisemono-byte(보드), [원본 smalltv-mod 3.19.1의 안내](https://github.com/giovi321/smalltv-mod/blob/v3.19.1/docs/src/content/docs/getting-started/hardware.md)에서 가져왔어요.</sub>
+
+**열지 않고 확인하기**: 제조사 설정 페이지의 업데이트 화면이 `SDC2`로 시작하는 파일만 받는다고 하면 이 보드예요.
+
+**열어서 확인하기**
+
+- **SDC2 보드**: 사진처럼 가운데에 작은 네모 칩(ESP8684)이 있고, USB-C 단자 옆에는 큰 칩이 없어요. 이 USB-C는 전원만 받아요.
+- **다른 보드**: USB-C 단자 옆에 다리가 16개인 `CH340C` 칩이 있으면 맞지 않아요.
+
+다른 보드에 올리면 화면이 켜지지 않을 수 있어요. 다른 제품과의 구별법은 [원본의 안내](https://giovi321.github.io/smalltv-mod/getting-started/hardware/)(영문)에 있어요.
+
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.3.1**
-- 파일: [smalltv-ko-1.3.1-c2-sdc2.bin](firmware/smalltv-ko-1.3.1-c2-sdc2.bin) (1,567,216바이트)
-- SHA-256: `4e48a3bd8e1d289de027d1312fdc30292efd181f2cbaa137406aac59fb45f851`
-- 소스: [smalltv-ko-1.3.1-source.tar.gz](source/smalltv-ko-1.3.1-source.tar.gz)
+- 버전: **1.4.0**
+- 파일: [smalltv-ko-1.4.0-c2-sdc2.bin](firmware/smalltv-ko-1.4.0-c2-sdc2.bin) (1,568,656바이트)
+- SHA-256: `0b0015b77c31c7ddf3097d5e3f64d8b23ba16ef2bd09e3837261f6d5f9dc8ad2`
+- 소스: [smalltv-ko-1.4.0-source.tar.gz](source/smalltv-ko-1.4.0-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
@@ -49,7 +70,7 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 ## 설치하기
 
-**SDC2 보드 전용이에요.** 겉모습이 같아도 안에 든 보드가 다른 제품이 있고, 다른 보드에 올리면 화면이 켜지지 않을 수 있어요. 제조사 설정 페이지의 업데이트 화면이 `SDC2`로 시작하는 파일만 받는다고 하면 이 보드예요. 자세한 구별법은 [원본의 안내](https://giovi321.github.io/smalltv-mod/getting-started/hardware/)에 있어요.
+**SDC2 보드 전용이에요.** 먼저 [어떤 기기에 쓰나요](#어떤-기기에-쓰나요)에서 내 기기가 맞는지 확인하세요.
 
 처음 한 번만 아래 방법으로 올리면, 다음 버전부터는 기기가 알아서 설치해요.
 
@@ -63,7 +84,7 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 2. [SDC2-smalltv-ko-installer-1.bin](installer/SDC2-smalltv-ko-installer-1.bin)을 받으세요. 파일 이름은 바꾸지 마세요.
 3. 제조사 설정 페이지의 **Firmware Update (OTA)** 화면에서 그 파일을 올리세요.
 4. 기기 화면에 **1/3 시험 받기**, **2/3 저장**, **3/3 바꾸기**가 차례로 나와요. 몇 분 걸려요. **2/3부터는 전원을 뽑지 마세요.**
-5. 한글판이 켜지면 화면에 설정 페이지의 주소가 잠깐 나와요. 휴대폰이나 컴퓨터에서 그 주소를 여세요. 놓쳤으면 전원을 뽑았다 꽂으면 다시 나와요.
+5. 한글판이 켜지면 화면에 설정 페이지의 주소가 나와요. 휴대폰이나 컴퓨터에서 그 주소를 여세요. 주소는 보여 줄 화면을 고를 때까지 계속 나와 있어요.
 
 <p><img src="images/install.png" width="640" alt="1/3 시험 받기: 받은 만큼의 퍼센트와 아직 바뀐 것이 없다는 말. 2/3 저장: 전원을 뽑지 말라는 말. 한글판이 켜졌을 때: 네트워크 이름과 설정 페이지의 주소"></p>
 
@@ -86,9 +107,11 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 ### 설치한 다음
 
-1. **시계** 탭에서 시간대를 `Asia/Seoul`, 시계 언어를 **한국어**로 고르세요.
-2. **날씨** 탭의 **기기 위치**에서 사는 곳을 찾아 고르세요. 특보를 볼 지역과 미세먼지 측정소는 광주 동구로 되어 있으니 함께 바꾸세요.
-3. **화면** 탭의 **모드**에서 볼 화면을 고르고 **설정 저장**을 누르세요. 고르기 전에는 Home Assistant 안내 화면이 나와요.
+1. **날씨** 탭의 **기기 위치**에서 시도와 시군구를 고르고 **날씨 받기**를 켜세요. 특보를 볼 지역과 미세먼지 측정소도 함께 정해져요.
+2. **화면** 탭의 **모드**에서 볼 화면을 고르세요. 그 화면에 더 필요한 것(인증키, 정류장)이 있으면 바로 아래에 나와요.
+3. **설정 저장**을 누르세요.
+
+영문 smalltv-mod에서 바꿨다면 **시계** 탭에서 시간대를 `Asia/Seoul`, 시계 언어를 **한국어**로 바꾸세요. 새 기기는 처음부터 이렇게 되어 있어요.
 
 ## 자동 업데이트
 
@@ -104,7 +127,8 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 아무 보증이 없어요. 설치는 본인의 책임으로 해 주세요.
 
-- 원본 smalltv-mod: giovi321, [WTFPL](https://github.com/giovi321/smalltv-mod/blob/main/LICENSE)
+- 원본 smalltv-mod: giovi321, [WTFPL](https://github.com/giovi321/smalltv-mod/blob/v3.19.1/LICENSE)
+- 기기와 보드 사진: Gablspul, ozunisemono-byte. 원본 smalltv-mod 3.19.1(WTFPL)의 안내에 실린 사진이에요
 - 한글 글꼴: Neo둥근모(Eunbin Jeong)를 고쳐 만든 것, 숫자 글꼴: Inter. 둘 다 SIL Open Font License 1.1
 - 설치 프로그램: CAW Clock의 SDC2 설치 프로그램(Piotr Kochan, CAW Clock contributors, MIT)을 고쳐 만든 것
 - 날씨: [Open-Meteo](https://open-meteo.com) (CC BY 4.0), 기상청. 미세먼지: 한국환경공단 에어코리아
