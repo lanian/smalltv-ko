@@ -55,22 +55,29 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 ### 제조사 펌웨어에서 바꾸기
 
-제조사의 업데이트 화면은 이 파일을 바로 받지 못해요. 그래서 같은 보드에서 도는 다른 공개 펌웨어(가상화폐 시세 시계)인 [CAW Clock](https://github.com/caw7777/caw-clock)의 설치 프로그램을 한 번 거쳐요. 케이블은 필요 없어요.
+제조사의 업데이트 화면에 파일 하나를 올리면, 기기가 최신 한글판을 여기에서 받아 스스로 설치해요. 케이블은 필요 없고, 기기에 저장된 집 WiFi도 그대로 이어받아요.
 
-> **제조사 펌웨어로는 되돌리기 어려워요.** 3번에서 저장 공간의 배치가 바뀌고, 제조사 펌웨어는 따로 받을 수 있는 곳이 없어요. 되돌릴 수 있게 하려면 먼저 기판에 시리얼 어댑터를 연결해서 백업해 두어야 해요.
+> **제조사 펌웨어로는 되돌리기 어려워요.** 설치하면서 저장 공간의 배치가 바뀌고, 제조사 펌웨어는 따로 받을 수 있는 곳이 없어요. 되돌릴 수 있게 하려면 먼저 기판에 시리얼 어댑터를 연결해서 [백업](https://giovi321.github.io/smalltv-mod/getting-started/flashing/#the-sdc2-board)해 두어야 해요.
 
-1. 기기가 제조사 펌웨어로 집 WiFi(2.4GHz)에 연결되어 있는지 확인하세요. 설치 프로그램이 인터넷에서 파일을 받아요.
-2. [CAW Clock의 최신 릴리스](https://github.com/caw7777/caw-clock/releases/latest)에서 `SDC2-CAW-Clock-Installer-<버전>.bin`을 받으세요. 파일 이름은 바꾸지 마세요.
-3. 제조사 설정 페이지의 **Firmware Update (OTA)** 화면에서 그 파일을 올리세요. 화면에 진행 상태가 나오고 몇 분 걸려요. **INSTALLING**이 보이는 동안에는 전원을 빼지 마세요.
-4. CAW Clock이 켜지면 화면에 나오는 주소를 여세요. **System** 탭의 **Install a file**에서, 위의 "지금 버전"에서 받은 한글판 `.bin` 파일을 올리세요.
-5. 기기가 재시작하고 화면에 **설정 모드**가 나와요. 휴대폰으로 `SmallTV-Setup` WiFi에 연결하고 `http://192.168.4.1`을 여세요.
-6. **WiFi** 탭에서 **네트워크 찾기**로 집 WiFi를 고르고 비밀번호를 넣은 뒤 **저장하고 연결 (재시작)** 버튼을 누르세요.
+1. 기기가 제조사 펌웨어로 집 WiFi(2.4GHz)에 연결되어 있는지 확인하세요.
+2. [SDC2-smalltv-ko-installer-1.bin](installer/SDC2-smalltv-ko-installer-1.bin)을 받으세요. 파일 이름은 바꾸지 마세요.
+3. 제조사 설정 페이지의 **Firmware Update (OTA)** 화면에서 그 파일을 올리세요.
+4. 기기 화면에 **1/3 시험 받기**, **2/3 저장**, **3/3 바꾸기**가 차례로 나와요. 몇 분 걸려요. **2/3부터는 전원을 뽑지 마세요.**
+5. 한글판이 켜지면 화면에 설정 페이지의 주소가 잠깐 나와요. 휴대폰이나 컴퓨터에서 그 주소를 여세요. 놓쳤으면 전원을 뽑았다 꽂으면 다시 나와요.
 
-<p><img src="images/install.png" width="480" alt="5번의 설정 모드 화면: SmallTV-Setup WiFi에 연결하고 192.168.4.1 열기. 6번에서 연결됐을 때의 화면: 네트워크 이름과 설정 페이지의 주소"></p>
+<p><img src="images/install.png" width="640" alt="1/3 시험 받기: 받은 만큼의 퍼센트와 아직 바뀐 것이 없다는 말. 2/3 저장: 전원을 뽑지 말라는 말. 한글판이 켜졌을 때: 네트워크 이름과 설정 페이지의 주소"></p>
 
-3번에서 1분쯤 뒤에 **Failed**가 나오면, 제조사 화면을 움직이는 그림(GIF)이 없는 것으로 바꾸고 다시 올려 보세요.
+**잘 안 될 때**
 
-이 순서는 [원본의 설치 안내](https://giovi321.github.io/smalltv-mod/getting-started/flashing/#the-sdc2-board)와 [CAW Clock의 설치 안내](https://github.com/caw7777/caw-clock/blob/main/INSTALL.md#d-from-the-factory-firmware-sdc2)를 따른 것이에요. 시리얼로 백업하고 설치하는 방법도 원본의 안내에 있어요.
+- **업로드가 1분쯤 뒤에 Failed로 끝나면**: 제조사 화면을 움직이는 그림(GIF)이 없는 것으로 바꾸고 다시 올려 보세요.
+- **화면에 "WiFi가 필요해요"가 나오면**: 휴대폰으로 `SmallTV-Install` WiFi에 연결하고(비밀번호는 기기 화면에 있어요) `http://192.168.4.1`을 열어 집 WiFi를 골라 주세요. WPA3만 쓰는 공유기에는 연결하지 못해요.
+- **"설치하지 못했어요"가 나오면**: 30초 뒤에 제조사 화면으로 돌아가요. 1/3에서 멈췄으면 바뀐 것이 없어요. 2/3에서 멈췄으면 기기에 넣어 둔 그림이 지워졌을 수 있어요. 인터넷을 확인하고 3번부터 다시 해 보세요.
+- **전원이 끊겼으면**: 다시 켜면 이어서 하거나 제조사 화면이 나와요. 다만 **3/3 바꾸기**가 나온 1초 안쪽에 끊기면 기기가 켜지지 않고, 시리얼 어댑터로만 살릴 수 있어요.
+
+설치 프로그램은 [CAW Clock](https://github.com/caw7777/caw-clock)의 것을 바탕으로 만들었어요. 하는 일과 시험한 내용은 [소스](source/smalltv-ko-installer-1-source.tar.gz)의 README에 있어요.
+
+- 크기: 657,136바이트
+- SHA-256: `5e1b30e9354a44fffd44ef995da4a01c08e8f4a76c1277238d1a6b00d43ee41b`
 
 ### 영문 smalltv-mod에서 바꾸기
 
@@ -99,6 +106,7 @@ SmallTV(ESP8684, SDC2 보드)에 올리는 [smalltv-mod](https://github.com/giov
 
 - 원본 smalltv-mod: giovi321, [WTFPL](https://github.com/giovi321/smalltv-mod/blob/main/LICENSE)
 - 한글 글꼴: Neo둥근모(Eunbin Jeong)를 고쳐 만든 것, 숫자 글꼴: Inter. 둘 다 SIL Open Font License 1.1
+- 설치 프로그램: CAW Clock의 SDC2 설치 프로그램(Piotr Kochan, CAW Clock contributors, MIT)을 고쳐 만든 것
 - 날씨: [Open-Meteo](https://open-meteo.com) (CC BY 4.0), 기상청. 미세먼지: 한국환경공단 에어코리아
 - 함께 들어간 라이브러리의 저작권과 라이선스: [LICENSES.txt](LICENSES.txt)
 - 소스와 빌드 방법: [source 폴더](source)
