@@ -10,20 +10,34 @@
 
 ## 테마 받기
 
-새 기기에는 테마가 들어 있지 않아요. 아래에서 받아 넣으세요.
+새 기기에는 테마가 들어 있지 않아요. 1.5.0부터는 설정 페이지에서 버튼으로 받아요.
 
-- [음력 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-lunar-clock.stheme): 요일, 시각, 양력과 음력 날짜
-- [날씨 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-weather-clock.stheme): 날짜, 시각, 지금 날씨. [날씨](weather.md)를 켜야 날씨가 나와요
-- [한글 날짜 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-clock.stheme): 요일, 시각, 날짜. 목록에는 Korean Clock으로 나와요
-- 그림의 넷째 시계는 [원본의 예시 테마](https://github.com/giovi321/smalltv-mod/tree/main/examples/themes) 가운데 `bebas-clock.stheme`이에요. 영문 테마도 날짜는 한국어로 나와요.
+1. 휴대폰이나 PC로 설정 페이지를 열고 **시계** 탭으로 가세요.
+2. **기본 테마 받기**를 누르세요. 음력 시계, 날씨 시계, 한글 날짜 시계가 기기에 들어가요.
+3. **이 테마 사용**을 누르세요. 화면 탭에서 테마 시계를 이미 골라 저장했으면 2번에서 바로 나와요.
+
+<p><img src="../images/page-theme-get.png" width="360" alt="설정 페이지 시계 탭의 테마 시계 카드 두 가지. 테마가 없을 때: 아직 테마가 없다는 안내와 기본 테마 받기 단추. 테마가 있을 때: 저장소의 테마 목록에서 넣을 것을 고르는 스위치와 고른 테마 넣기 단추"></p>
+
+테마가 이미 있는 기기에서는 목록이 나와요. 넣을 것을 고르고 **고른 테마 넣기**를 누르세요. 쓰던 테마는 그대로예요. 이 저장소에 테마가 더해지면 그 목록에도 나와요.
+
+테마는 기기가 아니라 설정 페이지를 연 휴대폰이나 PC가 인터넷에서 받아요. 기기의 설정용 WiFi(`SmallTV-Setup`)에 연결되어 있으면 인터넷이 안 되니, 기기와 휴대폰을 모두 집 WiFi에 연결한 뒤에 누르세요.
 
 ## 켜는 방법
 
 1. 설정 페이지의 **시계** 탭에서 시간대가 `Asia/Seoul`, 시계 언어가 **한국어**인지 확인하세요. 1.4.0부터 새 기기는 이렇게 되어 있어요. 다르면 고치고 **설정 저장**을 누르세요.
-2. **테마 시계** 카드의 **테마 설치**를 펼쳐서 받은 파일을 고르고 **.stheme 설치**를 누르세요. 여러 개를 한 번에 골라도 돼요.
+2. 테마가 없으면 위의 **기본 테마 받기**로 넣으세요.
 3. **설치된 테마**에서 고르고 **이 테마 사용**을 누르세요.
 
-<p><img src="../images/page-clock.png" width="360" alt="설정 페이지 시계 탭: 설치된 테마, 자동 전환, 시간대, 시계 언어, 한국어 날짜 형식"></p>
+<p><img src="../images/page-clock.png" width="360" alt="설정 페이지 시계 탭: 설치된 테마, 기본 테마 받기, 자동 전환, 시간대, 시계 언어, 한국어 날짜 형식"></p>
+
+## 파일로 넣기
+
+직접 만들었거나 다른 곳에서 받은 테마는 **테마 시계** 카드의 **테마 설치**를 펼쳐서 파일을 고르고 **.stheme 설치**를 누르세요. 여러 개를 한 번에 골라도 돼요. 1.4.0까지의 버전에서는 기본 테마도 이렇게 넣어요.
+
+- [음력 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-lunar-clock.stheme): 요일, 시각, 양력과 음력 날짜
+- [날씨 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-weather-clock.stheme): 날짜, 시각, 지금 날씨. [날씨](weather.md)를 켜야 날씨가 나와요
+- [한글 날짜 시계](https://github.com/lanian/smalltv-ko/raw/main/themes/korean-clock.stheme): 요일, 시각, 날짜
+- 그림의 넷째 시계는 [원본의 예시 테마](https://github.com/giovi321/smalltv-mod/tree/main/examples/themes) 가운데 `bebas-clock.stheme`이에요. 영문 테마도 날짜는 한국어로 나와요.
 
 ## 고를 수 있는 것
 

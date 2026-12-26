@@ -1,0 +1,5 @@
+[
+ {"id": "korean-lunar-clock", "name": "음력 시계", "about": "요일, 시각, 양력과 음력 날짜", "basic": true},
+ {"id": "korean-weather-clock", "name": "날씨 시계", "about": "날짜, 시각, 지금 날씨(날씨를 켜야 나와요)", "basic": true},
+ {"id": "korean-clock", "name": "한글 날짜 시계", "about": "요일, 시각, 날짜", "basic": true}
+]
