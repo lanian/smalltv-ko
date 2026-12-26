@@ -9,6 +9,7 @@ SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [small
 <p>
 <a href="guide/weather.md"><img src="images/menu-weather.png" width="150" alt="날씨: 지금 기온과 비 소식, 나흘 예보가 나온 기기 화면"></a>
 <a href="guide/bus.md"><img src="images/menu-bus.png" width="150" alt="버스 도착: 버스 세 대의 노선과 남은 시간이 나온 기기 화면"></a>
+<a href="guide/calendar.md"><img src="images/menu-calendar.png" width="150" alt="일정과 D-day: 26분 뒤 팀 회의와 그 뒤의 일정, 엄마 생신 D-3이 나온 기기 화면"></a>
 <a href="guide/photo.md"><img src="images/menu-photo.png" width="150" alt="사진 액자: 노을 그림 위에 날짜와 시각이 나온 기기 화면"></a>
 <a href="guide/clock.md"><img src="images/menu-clock.png" width="150" alt="테마 시계: 요일, 시각, 양력과 음력 날짜가 나온 기기 화면"></a>
 <a href="guide/screen.md"><img src="images/menu-screen.png" width="150" alt="화면과 순환: 밝은 배경으로 나온 버스 도착 화면"></a>
@@ -19,7 +20,7 @@ SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [small
 <a href="guide/settings.md"><img src="images/menu-settings.png" width="150" alt="설정 페이지: 상태 탭의 첫 부분"></a>
 </p>
 
-<sub>그림은 기기와 같은 그리기 코드로 컴퓨터에서 그린 것이고, 기기를 찍은 사진은 아니에요. 날씨, 버스, 이름, 주소는 지어낸 값이에요.</sub>
+<sub>그림은 기기와 같은 그리기 코드로 컴퓨터에서 그린 것이고, 기기를 찍은 사진은 아니에요. 날씨, 버스, 일정, 이름, 주소는 지어낸 값이에요.</sub>
 
 ## 어떤 기기에 쓰나요
 
@@ -45,10 +46,10 @@ SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [small
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.5.1**
-- 파일: [smalltv-ko-1.5.1-c2-sdc2.bin](firmware/smalltv-ko-1.5.1-c2-sdc2.bin) (1,489,872바이트)
-- SHA-256: `3d51ef64824651d80842378abbca8a2ac0bd509d60d66f58f2c6af61253551b3`
-- 소스: [smalltv-ko-1.5.1-source.tar.gz](source/smalltv-ko-1.5.1-source.tar.gz)
+- 버전: **1.6.0**
+- 파일: [smalltv-ko-1.6.0-c2-sdc2.bin](firmware/smalltv-ko-1.6.0-c2-sdc2.bin) (1,532,800바이트)
+- SHA-256: `ff69eca310e86553f1ea4c8b5c656114040d6cdf0f39961ddab92ff4d25a03c5`
+- 소스: [smalltv-ko-1.6.0-source.tar.gz](source/smalltv-ko-1.6.0-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
@@ -57,6 +58,7 @@ SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [small
 
 - **[날씨](guide/weather.md)**: 지금 날씨, 시간별 날씨, 미세먼지, 비와 눈 예고(언제, 얼마나), 기상청 특보
 - **[버스 도착](guide/bus.md)**: 광주, 화순, 그 밖에 국토교통부(TAGO)에 있는 도시. 나갈 시간도 알려 줘요
+- **[일정과 D-day](guide/calendar.md)**: 구글 캘린더의 다음 일정까지 남은 시간과 다가오는 D-day. 음력 생일도 넣을 수 있어요
 - **[사진 액자](guide/photo.md)**: 휴대폰의 사진을 넣고, 그 위에 시계를 보여 줘요
 - **[테마 시계](guide/clock.md)**: 한국어 날짜와 음력. 설정 페이지에서 버튼으로 테마를 받고, 여러 개를 저절로 바꿀 수 있어요
 - **[화면과 순환](guide/screen.md)**: 여러 화면을 번갈아 보기, 밝은 배경과 어두운 배경, 야간 모드
