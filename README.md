@@ -46,10 +46,10 @@ SmallTV(ESP8684, [SDC2 보드](#어떤-기기에-쓰나요))에 올리는 [small
 ## 지금 버전
 
 <!-- latest -->
-- 버전: **1.6.2**
-- 파일: [smalltv-ko-1.6.2-c2-sdc2.bin](firmware/smalltv-ko-1.6.2-c2-sdc2.bin) (1,536,672바이트)
-- SHA-256: `bddbf75da20b86238c1257ee0f16c963e2d47de9f1494d32f195fa4dfe9d8f3a`
-- 소스: [smalltv-ko-1.6.2-source.tar.gz](source/smalltv-ko-1.6.2-source.tar.gz)
+- 버전: **1.6.3**
+- 파일: [smalltv-ko-1.6.3-c2-sdc2.bin](firmware/smalltv-ko-1.6.3-c2-sdc2.bin) (1,527,104바이트)
+- SHA-256: `eaddda6946da04d6437e721771ed2c1387bb0d3559f273e43767b311c830dc21`
+- 소스: [smalltv-ko-1.6.3-source.tar.gz](source/smalltv-ko-1.6.3-source.tar.gz)
 <!-- /latest -->
 
 바뀐 점은 [버전 기록](VERSIONS.md)에 있어요.
