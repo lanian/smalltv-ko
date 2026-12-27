@@ -1,7 +1,7 @@
 {
  "variant": "c2-sdc2",
- "version": "1.6.0",
- "size": 1532800,
- "sha256": "ff69eca310e86553f1ea4c8b5c656114040d6cdf0f39961ddab92ff4d25a03c5",
- "notes": "구글 캘린더의 다음 일정과 D-day를 보여 주는 화면이 생겼어요"
+ "version": "1.6.1",
+ "size": 1533840,
+ "sha256": "68554d3bb9549f73837b224a060e9fb90c26348e03b4cd1775b4133c9c94a6e4",
+ "notes": "종일 일정을 되풀이에 따라 일정과 D-day로 나눠 보여 줘요"
 }
